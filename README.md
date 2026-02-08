@@ -1,0 +1,1 @@
+## Learn how to use Rust to programming STM32 Timer as downcounting and center-aligned counter [here](https://gihex.com/microcontroller/stm32f103c8-rust-timer-as-counter-downcounting-and-center-aligned/)
